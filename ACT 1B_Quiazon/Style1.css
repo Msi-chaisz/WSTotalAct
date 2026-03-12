@@ -1,0 +1,124 @@
+ 
+       .Main{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 75dvh;
+            flex-direction: column;
+       }
+        .Form1 {
+            background-color: white;
+            width: 200px;
+            border:1px solid;
+            padding-left: 50px;
+            padding-right: 50px;
+            padding-bottom: 100px;
+            padding-top: 25px;
+            border-radius: 8px;
+            box-shadow: 11px 10px 0px -5px rgba(3,0,0,0.29);
+            -webkit-box-shadow: 11px 10px 0px -5px rgba(3,0,0,0.29);
+            -moz-box-shadow: 11px 10px 0px -5px rgba(3,0,0,0.29);
+            animation: mover1 0.2s linear infinite;
+            position: sticky;
+            top: 0;
+            bottom: 0;
+         }
+
+    
+
+        .Form1 input {
+            border-color: rgb(223, 217, 217);
+            margin: 5px;
+            outline: none;
+            padding: 10px;
+            border-radius: 8px;
+            animation: mover 0.2s linear infinite;
+        }
+
+        .btn_submit {
+            background-color: palevioletred;
+            color: white;
+            transition: .0.3s ease;
+            width: 195px;
+           
+        }
+
+             @keyframes mover {
+            0% {
+                text-shadow: 0 0 30px rgb(0, 0, 0, 0);
+            }
+
+            50% {
+                text-shadow: 0 0 30px rgb(0, 0, 0, 0.30);
+                transform: translateY(40px);
+                transform: translateX(40px);
+            }
+
+            100% {
+                text-shadow: 0 0 30px rgb(0, 0, 0, 0);
+            }
+         }
+
+         span:nth-child(1){
+            animation-delay: 5s;
+         }
+
+               @keyframes mover1 {
+            0% {
+                text-shadow: 0 0 30px rgb(0, 0, 0, 0);
+            }
+
+            50% {
+                text-shadow: 0 0 30px rgb(0, 0, 0, 0.30);
+                transform: translateY(100px);
+          
+            }
+
+            100% {
+                text-shadow: 0 0 30px rgb(0, 0, 0, 0);
+            }
+         }
+
+         span:nth-child(1){
+            animation-delay: 5s;
+         }
+        .btn_submit:hover {
+            background-color: orange;
+            color: white;
+            width: 250px;
+        }
+
+   
+
+        .Form1 h1{
+            color: palevioletred;    
+            font-family: "Aldrich", sans-serif;
+            font-size: 25px;
+            display: flex;
+            padding-left: 25%;
+            padding-right: 25%;
+            animation: mover 0.2s linear infinite;
+       
+        }
+
+        .Form1 a {
+            text-decoration: none;
+            color: blue;    
+            font-family: Arial;
+            padding-top: 5PX    ;
+            font-size: 12px;
+            display: flex;
+            padding-left: 25%;
+             animation: mover 0.2s linear infinite;
+        }
+
+        @keyframes color-change {
+    0% { color: palevioletred; }   /* Start at red */
+    50% { color: blue; }  /* Midpoint blue */
+    100% { color: orange; } /* End at red, seamlessly loops */
+}
+
+h1{
+    font-size: 3em;
+    animation: color-change 4s infinite; /* 4 second duration, loops forever */
+}
